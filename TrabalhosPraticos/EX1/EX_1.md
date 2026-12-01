@@ -48,6 +48,13 @@ ALTERNATIVA:
 
 <img width="1172" height="772" alt="EX_B_ALTERNATIVA _F" src="https://github.com/user-attachments/assets/6a954d8c-e7bd-46be-aa1e-323939f72a3d" />
 
+E. Adaptação para Instagram (exercício Y)
+Apenas para quem fizer o exercício Y do conjunto II (abaixo), poderão realizar a produção de imagens que adaptem o vosso cartaz para partilha no Instagram, ou seja, num pequeno ecrã. Isto obriga à produção de duas versões adaptadas em termos de formato e resolução, que deverão preservar todos os elementos do cartaz mantendo-os legíveis.
+
+Formato: 1 x story + 1 x post - consultar guia de tamanhos do Instagram;
+Ficheiros: 2 x PNG - um para a story, outro para o post.
+
+
 
 Conjunto II
 Deverão realizar dois dos seguintes exercícios. Cada um contribuirá com 25% para a nota do trabalho. (Caso realizem mais, serão considerados apenas os dois melhores.)
