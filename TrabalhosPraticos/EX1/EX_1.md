@@ -78,9 +78,25 @@ FINAL:
 
 <img width="447" height="600" alt="estatuafonso" src="https://github.com/user-attachments/assets/702e0dc2-5e79-4a7f-9d5a-ac72befb7e06" />
 
+ALTERNATIVA:
+
+ORIGEM:
+
+https://commons.wikimedia.org/wiki/Commons:Explore/Pictures#/media/File:Maria_Saal_Pfarr-und_Wallfahrtskirche_Mariae_Himmelfahrt_SO-Ansicht_28092016_4589.jpg
+
+
+<img width="1016" height="648" alt="image" src="https://github.com/user-attachments/assets/033770a0-6ff6-4de8-b507-547d391cdd60" />
+
+
+
+
 
 Y. Cartaz de evento
 Elaborar um cartaz a promover um evento à vossa escolha (uma feira de emprego, um concerto, um evento desportivo, uma convenção de jogos, etc, etc.): este tanto pode ser fictício (com nome, local, e data inventados por vós), como poderá ser inspirado num evento real. Deverá obrigatoriamente incluir um título, data(s) e local, slogan ou informação de bilheteira, e o logotipo do IPMAIA.
+
+ORIGEM:
+
+https://unsplash.com/pt-br/s/fotografias/outdoor-cinema-night?asset=%5B%22Photos%22%2C%7B%22slug%22%3A%22pessoa-filmando-concerto-ao-ar-livre-com-camera-aP9v4ga_MxU%22%7D%5D
 
 PROCESSO:
 
