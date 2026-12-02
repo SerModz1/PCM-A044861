@@ -62,6 +62,10 @@ Deverão realizar dois dos seguintes exercícios. Cada um contribuirá com 25% p
 X. 'Viajantes no tempo'
 Partindo de uma imagem histórica (ver bibliotecas de imagem), deverão inserir pelo menos dois elementos anacrónicos (ex., alguém a falar ao telemóvel no séc. XIX). Não se pretende uma mera colagem; deverão explorar técnicas que tornem o resultado final 'credível', recorrendo a ferramentas de ajuste de cor, usar efeitos que adequem a nitidez e o 'grão' à imagem original, etc. Neste exercício será dada especial atenção à documentação do trabalho em curso que partilharem no caderno digital.
 
+ORIGEM:
+
+https://portugaltop.wordpress.com/portugal-top-10/monumentos/
+
 PROCESSO:
 
 <img width="1167" height="651" alt="EX_X_P1" src="https://github.com/user-attachments/assets/d1f1341a-9d9f-48ac-9a4b-782561297303" />
